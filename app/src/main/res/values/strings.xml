@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Liquid</string>
+    <string name="home_title">Liquid</string>
+    <string name="home_subtitle">Fast and stable xray-core proxy control</string>
+    <string name="home_empty_title">No proxy profiles yet</string>
+    <string name="home_empty_body">Add your first profile to start routing traffic through Liquid.</string>
+    <string name="home_status_active">Active</string>
+    <string name="home_status_ready">Ready</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_blue_600">#0066FF</color>
+    <color name="brand_blue_400">#5A8CFF</color>
+    <color name="brand_teal_500">#00B3A4</color>
+    <color name="neutral_950">#10131A</color>
+    <color name="neutral_50">#F6F8FC</color>
+</resources>
